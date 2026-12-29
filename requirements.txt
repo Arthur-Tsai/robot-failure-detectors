@@ -1,0 +1,6 @@
+# Enough for the scripts in reproduce/ (tested with Python 3.12, NumPy 2.5.5, Matplotlib 3.11.2)
+numpy
+matplotlib
+# The full pipeline needs two further environments, see README.md:
+#   audit/src/aprollout/requirements_pinned.txt   rollouts, image features, detector training
+#   ActProbe's requirements-table1.txt, plus scipy, pandas and scikit-learn   analysis of released data

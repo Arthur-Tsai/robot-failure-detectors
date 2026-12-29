@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+.venv/
+.DS_Store
+# written by the full pipeline
+audit/data/
+audit/results/
+audit/cache/
+audit/env/
+audit/env_rollout/
+audit/third_party/
+audit/logs/
+complementarity/work/
+complementarity/local/
