@@ -1,0 +1,9 @@
+row,column,value,ci_low,ci_high
+ActProbe (mean),Pooled pairs,9.226564782409143,,
+ActProbe (mean),Same-task pairs,-0.033434116552521057,,
+ActProbe (mean),"Settings ahead, pooled (of 9)",7,,
+ActProbe (mean),"Settings ahead, same task (of 9)",3,,
+"SAFE-LSTM, seen tasks",Pooled pairs,8.967672999,4.8720951249999995,13.5052052
+"SAFE-LSTM, seen tasks",Same-task pairs,1.0451609069999999,-8.957023718,10.90841548
+"SAFE-LSTM, unseen tasks",Pooled pairs,6.185795679,2.6737663549999997,10.42741628
+"SAFE-LSTM, unseen tasks",Same-task pairs,-14.086833570000001,-23.44847376,-3.012971518

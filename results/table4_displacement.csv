@@ -1,0 +1,15 @@
+row,column,value,ci_low,ci_high
+0 mm,Outcome flips (%),0.0,,
+0 mm,Failure rate (%),29.2,,
+0.1 mm,Outcome flips (%),15.8,12.8,18.8
+0.1 mm,Failure rate (%),28.599999999999998,,
+0.1 mm,Change of failure rate (points),-0.6,-4.0,2.8000000000000003
+1 mm,Outcome flips (%),20.4,17.0,23.799999999999997
+1 mm,Failure rate (%),29.2,,
+1 mm,Change of failure rate (points),0.0,-3.8,3.8
+3 mm,Outcome flips (%),25.0,21.4,28.599999999999998
+3 mm,Failure rate (%),28.599999999999998,,
+3 mm,Change of failure rate (points),-0.6,-5.0,3.5999999999999996
+10 mm,Outcome flips (%),27.200000000000003,23.599999999999998,30.8
+10 mm,Failure rate (%),32.4,,
+10 mm,Change of failure rate (points),3.2,-1.4000000000000001,8.0

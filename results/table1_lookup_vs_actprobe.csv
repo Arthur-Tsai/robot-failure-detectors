@@ -1,0 +1,21 @@
+row,column,value,ci_low,ci_high
+"π0, LIBERO",Cross-task pairs (%),93.53061224489795,,
+"π0, LIBERO",ActProbe,83.25170068027211,,
+"π0, LIBERO",Lookup table,83.41836734693877,,
+"π0, LIBERO",ActProbe − lookup,0.2653061224489828,-1.8622448979591755,2.515816326530609
+"OpenVLA, LIBERO",Cross-task pairs (%),91.21455499098509,,
+"OpenVLA, LIBERO",ActProbe,75.13385783751298,,
+"OpenVLA, LIBERO",Lookup table,69.38206851335846,,
+"OpenVLA, LIBERO",ActProbe − lookup,7.170955581052285,3.6327036551384966,10.66239141124406
+"GR00T, RoboCasa",Cross-task pairs (%),96.67226471902343,,
+"GR00T, RoboCasa",ActProbe,83.39840694996704,,
+"GR00T, RoboCasa",Lookup table,80.22499231016204,,
+"GR00T, RoboCasa",ActProbe − lookup,3.3919482344805574,2.6417035067906287,4.154992051963095
+"π0.5, RoboCasa single-stage",Cross-task pairs (%),96.3916789641548,,
+"π0.5, RoboCasa single-stage",ActProbe,76.62049158217101,,
+"π0.5, RoboCasa single-stage",Lookup table,74.98690912552959,,
+"π0.5, RoboCasa single-stage",ActProbe − lookup,2.494406626362633,-0.27972818584281606,5.253040653115618
+"π0.5, RoboCasa multi-stage",Cross-task pairs (%),83.66431774503523,,
+"π0.5, RoboCasa multi-stage",ActProbe,76.84176809737347,,
+"π0.5, RoboCasa multi-stage",Lookup table,73.2222934016656,,
+"π0.5, RoboCasa multi-stage",ActProbe − lookup,4.548366431774509,-0.11250800768737466,9.28931774503523
