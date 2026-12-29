@@ -2,7 +2,7 @@
 
 **From Task Difficulty and Scene Differences to Multimodal Information**
 
-Guan-Chen Lin, Pin-Yen Chiu, Cheng-en Tsai · [Report (PDF)](report/report.pdf) · [All result tables](results/README.md)
+Guan-Chen Lin, Pin-Yen Chiu, Cheng-en Tsai · [Report (PDF)](report/report.pdf) · [Poster (PDF)](poster/poster.pdf) · [All result tables](results/README.md)
 
 Failure detectors for robot policies report high scores, but a high score does not show whether a detector understands
 the current attempt or benefits from shortcuts. We keep the detectors fixed and control three shortcuts one after another.
@@ -33,6 +33,9 @@ python reproduce/make_figures.py        # write results/figures
 - `[table]`: read from a result table of the full pipeline in `reproduce/data/`. Recomputing it needs the rollouts or the
   released checkpoints.
 
+The poster gives the gap between ActProbe and the lookup table as a difference of training-seed means, the report as that
+of the seed ensemble with an interval, so these values differ slightly (for example −0.2 and +0.3 for π0).
+
 Not covered: the shuffled-label controls other than for gated fusion, and the fusion of two detectors in Appendix D.
 
 ## Where to start reading
@@ -51,6 +54,7 @@ Not covered: the shuffled-label controls other than for gated fusion, and the fu
 
 ```
 report/            the report
+poster/            the poster as presented in the course
 results/           result tables and figures of the report
 reproduce/         scripts and data that generate results/
 audit/             RQ1 and RQ2: rollouts, existing detectors, same-task and same-scene evaluation
